@@ -33,6 +33,7 @@ Curated an organized learning path with the best learning resources to grow as a
 ## Tools 
 ### Cloud Data Warehousing 
 ### dbt
+- [dbt-doctor](https://github.com/joachimhodana/dbt-doctor) - CLI linter and health score for dbt projects (SQL, YAML, Jinja) with optional SQLFluff, PR comments, and GitHub Actions CI.
 ### Looker
 ### git & GitHub
 - [About git](https://docs.github.com/en/get-started/using-git/about-git)
